@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "84496384387",
+    "project_id": "finsaathi-9b22c",
+    "storage_bucket": "finsaathi-9b22c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84496384387:android:86c82c10f65209236176b6",
+        "android_client_info": {
+          "package_name": "com.example.finsaathi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNR3GAqtKZLlL87hMwdxCAsSOFjzE1YQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
